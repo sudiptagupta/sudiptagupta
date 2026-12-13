@@ -10,6 +10,12 @@ data platforms with Power BI, Databricks and Python. Outside that work I build m
 including [ZeroImpulse](https://apps.apple.com/us/app/zeroimpulse-no-spend-tracker/id6832409366), a no-spend tracker
 on the App Store. I share how I build and launch them as FounderQuest.
 
+## Free resources
+
+- [UI component checklist](https://github.com/sudiptagupta/ui-component-checklist): 35 checks every button, form
+  field, menu, dialog or other interface part should pass before it ships, from keyboard focus and contrast to small
+  screens, motion and states, each with its WCAG or ARIA source. Free to use under CC BY 4.0.
+
 ## Elsewhere
 
 - [About me on WebTopic](https://www.webtopic.com/about/)
